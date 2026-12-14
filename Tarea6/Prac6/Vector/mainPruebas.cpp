@@ -248,6 +248,155 @@ void probarUnir() {
 
 } // probarUnir()
 
+
+// Diseño:
+// --> probarInterseccion()
+
+void probarInterseccion() {
+
+    // Crear el primer conjunto.
+    Conjunto c1;
+
+    c1.anyadir(1);
+    c1.anyadir(2);
+    c1.anyadir(3);
+
+    // Crear el segundo conjunto.
+    Conjunto c2;
+
+    c2.anyadir(3);
+    c2.anyadir(4);
+    c2.anyadir(5);
+
+    // Calcular la interseccion.
+    Conjunto c3 = c1.interseccion(c2);
+
+    // Comprobar el resultado.
+    assert(c3.talla() == 1);
+    assert(c3.contiene(3) == true);
+    assert(c3.contiene(1) == false);
+    assert(c3.contiene(2) == false);
+    assert(c3.contiene(4) == false);
+    assert(c3.contiene(5) == false);
+
+    // Probar con un conjunto vacio.
+    Conjunto vacio;
+
+    assert(c1.interseccion(vacio).talla() == 0);
+
+    // Probar la interseccion consigo mismo.
+    assert(c1.interseccion(c1).talla() == 3);
+
+    // Comprobar los conjuntos originales.
+    assert(c1.talla() == 3);
+    assert(c2.talla() == 3);
+
+    cout << "Prueba de interseccion correcta." << endl;
+
+} // probarInterseccion()
+
+
+// Diseño:
+// --> probarDiferencia()
+
+void probarDiferencia() {
+
+    // Crear el primer conjunto.
+    Conjunto c1;
+
+    c1.anyadir(1);
+    c1.anyadir(2);
+    c1.anyadir(3);
+
+    // Crear el segundo conjunto.
+    Conjunto c2;
+
+    c2.anyadir(3);
+    c2.anyadir(4);
+    c2.anyadir(5);
+
+    // Calcular la diferencia.
+    Conjunto c3 = c1.diferencia(c2);
+
+    // Comprobar el resultado.
+    assert(c3.talla() == 2);
+    assert(c3.contiene(1) == true);
+    assert(c3.contiene(2) == true);
+    assert(c3.contiene(3) == false);
+
+    // Calcular la diferencia inversa.
+    Conjunto c4 = c2.diferencia(c1);
+
+    assert(c4.talla() == 2);
+    assert(c4.contiene(4) == true);
+    assert(c4.contiene(5) == true);
+    assert(c4.contiene(3) == false);
+
+    // Probar la diferencia consigo mismo.
+    assert(c1.diferencia(c1).talla() == 0);
+
+    // Probar con un conjunto vacio.
+    Conjunto vacio;
+
+    assert(c1.diferencia(vacio).talla() == 3);
+    assert(vacio.diferencia(c1).talla() == 0);
+
+    // Comprobar los conjuntos originales.
+    assert(c1.talla() == 3);
+    assert(c2.talla() == 3);
+
+    cout << "Prueba de diferencia correcta." << endl;
+
+} // probarDiferencia()
+
+
+// Diseño:
+// --> probarDiferenciaSimetrica()
+
+void probarDiferenciaSimetrica() {
+
+    // Crear el primer conjunto.
+    Conjunto c1;
+
+    c1.anyadir(1);
+    c1.anyadir(2);
+    c1.anyadir(3);
+
+    // Crear el segundo conjunto.
+    Conjunto c2;
+
+    c2.anyadir(3);
+    c2.anyadir(4);
+    c2.anyadir(5);
+
+    // Calcular la diferencia simetrica.
+    Conjunto c3 = c1.diferenciaSimetrica(c2);
+
+    // Comprobar el resultado.
+    assert(c3.talla() == 4);
+    assert(c3.contiene(1) == true);
+    assert(c3.contiene(2) == true);
+    assert(c3.contiene(4) == true);
+    assert(c3.contiene(5) == true);
+    assert(c3.contiene(3) == false);
+
+    // Probar con conjuntos iguales.
+    assert(c1.diferenciaSimetrica(c1).talla() == 0);
+
+    // Probar con un conjunto vacio.
+    Conjunto vacio;
+
+    assert(c1.diferenciaSimetrica(vacio).talla() == 3);
+    assert(vacio.diferenciaSimetrica(c1).talla() == 3);
+
+    // Comprobar los conjuntos originales.
+    assert(c1.talla() == 3);
+    assert(c2.talla() == 3);
+
+    cout << "Prueba de diferencia simetrica correcta." << endl;
+
+} // probarDiferenciaSimetrica()
+
 // Diseño:
 // --> main() --> Z
 
@@ -260,6 +409,11 @@ int main() {
     probarAnyadir();
     probarEliminar();
     probarUnir();
+
+    // Ejecutar las pruebas voluntarias.
+    probarInterseccion();
+    probarDiferencia();
+    probarDiferenciaSimetrica();
 
     cout << "Todas las pruebas correctas." << endl;
 

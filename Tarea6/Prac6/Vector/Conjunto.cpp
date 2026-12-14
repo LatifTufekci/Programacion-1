@@ -122,3 +122,75 @@ Conjunto Conjunto::unir(const Conjunto& otro) const {
     return resultado;
 
 } // unir()
+
+
+// Diseño:
+// Conjunto --> interseccion() --> Conjunto
+
+Conjunto Conjunto::interseccion(const Conjunto& otro) const {
+
+    // Crear un conjunto resultado vacio.
+    Conjunto resultado;
+
+    // Recorrer los elementos del vector.
+    for (unsigned int i = 0; i < elementos.size(); i++) {
+
+        // Comprobar si el otro conjunto contiene el elemento.
+        if (otro.contiene(elementos[i])) {
+
+            // Añadir el elemento comun.
+            resultado.anyadir(elementos[i]);
+
+        } // if
+
+    } // for
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // interseccion()
+
+
+// Diseño:
+// Conjunto --> diferencia() --> Conjunto
+
+Conjunto Conjunto::diferencia(const Conjunto& otro) const {
+
+    // Crear un conjunto resultado vacio.
+    Conjunto resultado;
+
+    // Recorrer los elementos del vector.
+    for (unsigned int i = 0; i < elementos.size(); i++) {
+
+        // Comprobar si el elemento no existe en el otro.
+        if (!otro.contiene(elementos[i])) {
+
+            // Añadir el elemento al resultado.
+            resultado.anyadir(elementos[i]);
+
+        } // if
+
+    } // for
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // diferencia()
+
+
+// Diseño:
+// Conjunto --> diferenciaSimetrica() --> Conjunto
+
+Conjunto Conjunto::diferenciaSimetrica(const Conjunto& otro) const {
+
+    // Calcular las dos diferencias.
+    Conjunto d1 = diferencia(otro);
+    Conjunto d2 = otro.diferencia(*this);
+
+    // Unir las dos diferencias.
+    Conjunto resultado = d1.unir(d2);
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // diferenciaSimetrica()

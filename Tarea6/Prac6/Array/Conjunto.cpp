@@ -152,3 +152,79 @@ Conjunto Conjunto::unir(const Conjunto& otro) const {
     return resultado;
 
 } // unir()
+
+
+// Diseño:
+// Conjunto --> interseccion() --> Conjunto
+
+Conjunto Conjunto::interseccion(const Conjunto& otro) const {
+
+    // Crear un conjunto resultado vacio.
+    Conjunto resultado;
+
+    // Recorrer los elementos del conjunto actual.
+    for (unsigned int i = 0; i < cuantos; i++) {
+
+        // Comprobar si el otro conjunto contiene el elemento.
+        if (otro.contiene(elementos[i])) {
+
+            // Añadir el elemento comun al resultado.
+            resultado.anyadir(elementos[i]);
+
+        } // if
+
+    } // for
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // interseccion()
+
+
+// Diseño:
+// Conjunto --> diferencia() --> Conjunto
+
+Conjunto Conjunto::diferencia(const Conjunto& otro) const {
+
+    // Crear un conjunto resultado vacio.
+    Conjunto resultado;
+
+    // Recorrer los elementos del conjunto actual.
+    for (unsigned int i = 0; i < cuantos; i++) {
+
+        // Comprobar si el elemento no existe en el otro.
+        if (!otro.contiene(elementos[i])) {
+
+            // Añadir el elemento al resultado.
+            resultado.anyadir(elementos[i]);
+
+        } // if
+
+    } // for
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // diferencia()
+
+
+// Diseño:
+// Conjunto --> diferenciaSimetrica() --> Conjunto
+// Precondicion: el resultado contiene como maximo
+// 100 elementos distintos.
+
+Conjunto Conjunto::diferenciaSimetrica(const Conjunto& otro) const {
+
+    // Calcular la diferencia del conjunto actual.
+    Conjunto d1 = diferencia(otro);
+
+    // Calcular la diferencia del otro conjunto.
+    Conjunto d2 = otro.diferencia(*this);
+
+    // Unir las dos diferencias.
+    Conjunto resultado = d1.unir(d2);
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // diferenciaSimetrica()

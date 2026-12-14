@@ -40,6 +40,12 @@ public:
 
     Conjunto unir(const Conjunto& otro) const;
 
+    Conjunto interseccion(const Conjunto& otro) const;
+
+    Conjunto diferencia(const Conjunto& otro) const;
+
+    Conjunto diferenciaSimetrica(const Conjunto& otro) const;
+
 }; // class
 
 #endif
