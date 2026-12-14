@@ -5,6 +5,7 @@ Practica: Practica 6
 Decripcion: 
 */
 
+
 #ifndef CONJUNTO_YA_INCLUIDO
 #define CONJUNTO_YA_INCLUIDO
 
@@ -17,8 +18,12 @@ class Conjunto {
 
 private:
 
-    double elementos[10];
+    // Estado privado del conjunto.
+    double elementos[100];
     unsigned int cuantos;
+
+    // Metodo privado.
+    int donde(double valor) const;
 
 public:
 
@@ -27,6 +32,10 @@ public:
     void vaciar();
 
     unsigned int talla() const;
+
+    bool contiene(double valor) const;
+
+    void anyadir(double valor);
 
 }; // class
 

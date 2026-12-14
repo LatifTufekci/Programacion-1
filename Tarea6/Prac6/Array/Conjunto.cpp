@@ -46,3 +46,54 @@ unsigned int Conjunto::talla() const {
     return cuantos;
 
 } // talla()
+
+// Diseño:
+// R --> donde() --> Z
+
+int Conjunto::donde(double valor) const {
+
+    // Recorrer los elementos del conjunto.
+    for (unsigned int i = 0; i < cuantos; i++) {
+
+        // Comprobar si coincide con el valor.
+        if (elementos[i] == valor) {
+
+            // Devolver la posicion encontrada.
+            return i;
+
+        } // if
+
+    } // for
+
+    // El elemento no existe.
+    return -1;
+
+} // donde()
+
+// Diseño:
+// R --> contiene() --> B
+
+bool Conjunto::contiene(double valor) const {
+
+    // Comprobar si existe el elemento.
+    return donde(valor) != -1;
+
+} // contiene()
+
+// Diseño:
+// R --> anyadir()
+
+void Conjunto::anyadir(double valor) {
+
+    // Comprobar que no existe y hay espacio.
+    if (!contiene(valor) && cuantos < 100) {
+
+        // Guardar el nuevo elemento.
+        elementos[cuantos] = valor;
+
+        // Incrementar la cantidad de elementos.
+        cuantos++;
+
+    } // if
+
+} // anyadir()
