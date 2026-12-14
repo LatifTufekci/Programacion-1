@@ -97,3 +97,28 @@ void Conjunto::anyadir(double valor) {
     } // if
 
 } // anyadir()
+
+// Diseño:
+// R --> eliminar()
+
+void Conjunto::eliminar(double valor) {
+
+    // Buscar la posicion del elemento.
+    int pos = donde(valor);
+
+    // Comprobar si el elemento existe.
+    if (pos != -1) {
+
+        // Desplazar los elementos hacia la izquierda.
+        for (unsigned int i = pos; i < cuantos-1; i++) {
+
+            elementos[i] = elementos[i+1];
+
+        } // for
+
+        // Disminuir la cantidad de elementos.
+        cuantos--;
+
+    } // if
+
+} // eliminar()

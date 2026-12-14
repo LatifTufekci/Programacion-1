@@ -126,6 +126,63 @@ void probarAnyadir() {
 
 } // probarAnyadir()
 
+
+// Diseño:
+// --> probarEliminar()
+
+void probarEliminar() {
+
+    // Crear un conjunto con cuatro elementos.
+    Conjunto c1;
+
+    c1.anyadir(2);
+    c1.anyadir(5);
+    c1.anyadir(8);
+    c1.anyadir(9);
+
+    assert(c1.talla() == 4);
+
+    // Eliminar un elemento intermedio.
+    c1.eliminar(5);
+
+    assert(c1.talla() == 3);
+    assert(c1.contiene(5) == false);
+    assert(c1.contiene(2) == true);
+    assert(c1.contiene(8) == true);
+    assert(c1.contiene(9) == true);
+
+    // Intentar eliminar un elemento inexistente.
+    c1.eliminar(100);
+
+    assert(c1.talla() == 3);
+
+    // Eliminar el primer elemento.
+    c1.eliminar(2);
+
+    assert(c1.talla() == 2);
+    assert(c1.contiene(2) == false);
+
+    // Eliminar el ultimo elemento.
+    c1.eliminar(9);
+
+    assert(c1.talla() == 1);
+    assert(c1.contiene(9) == false);
+
+    // Eliminar el unico elemento restante.
+    c1.eliminar(8);
+
+    assert(c1.talla() == 0);
+    assert(c1.contiene(8) == false);
+
+    // Intentar eliminar de un conjunto vacio.
+    c1.eliminar(3);
+
+    assert(c1.talla() == 0);
+
+    cout << "Prueba de eliminar correcta." << endl;
+
+} // probarEliminar()
+
 // Diseño:
 // --> main() --> Z
 
@@ -136,6 +193,7 @@ int main() {
     probarVaciar();
     probarContiene();
     probarAnyadir();
+    probarEliminar();
 
     cout << "Todas las pruebas correctas." << endl;
 

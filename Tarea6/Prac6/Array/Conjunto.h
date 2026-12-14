@@ -37,6 +37,8 @@ public:
 
     void anyadir(double valor);
 
+    void eliminar(double valor);
+
 }; // class
 
 #endif
