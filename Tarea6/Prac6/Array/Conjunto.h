@@ -5,7 +5,6 @@ Practica: Practica 6
 Decripcion: 
 */
 
-
 #ifndef CONJUNTO_YA_INCLUIDO
 #define CONJUNTO_YA_INCLUIDO
 
