@@ -183,6 +183,71 @@ void probarEliminar() {
 
 } // probarEliminar()
 
+
+// Diseño:
+// --> probarUnir()
+
+void probarUnir() {
+
+    // Crear el primer conjunto.
+    Conjunto c1;
+
+    c1.anyadir(2);
+    c1.anyadir(5);
+    c1.anyadir(8);
+
+    // Crear el segundo conjunto.
+    Conjunto c2;
+
+    c2.anyadir(8);
+    c2.anyadir(9);
+    c2.anyadir(12);
+
+    // Realizar la union.
+    Conjunto c3 = c1.unir(c2);
+
+    // Comprobar la talla del resultado.
+    assert(c3.talla() == 5);
+
+    // Comprobar todos los elementos.
+    assert(c3.contiene(2) == true);
+    assert(c3.contiene(5) == true);
+    assert(c3.contiene(8) == true);
+    assert(c3.contiene(9) == true);
+    assert(c3.contiene(12) == true);
+    assert(c3.contiene(100) == false);
+
+    // Comprobar que los conjuntos originales
+    // no han sido modificados.
+    assert(c1.talla() == 3);
+    assert(c2.talla() == 3);
+    assert(c1.contiene(9) == false);
+    assert(c2.contiene(2) == false);
+
+    // Probar la union con un conjunto vacio.
+    Conjunto vacio;
+
+    Conjunto c4 = c1.unir(vacio);
+
+    assert(c4.talla() == 3);
+    assert(c4.contiene(2) == true);
+    assert(c4.contiene(5) == true);
+    assert(c4.contiene(8) == true);
+
+    // Probar la union consigo mismo.
+    Conjunto c5 = c1.unir(c1);
+
+    assert(c5.talla() == 3);
+
+    // Probar la union de dos conjuntos vacios.
+    Conjunto c6 = vacio.unir(vacio);
+
+    assert(c6.talla() == 0);
+
+    cout << "Prueba de unir correcta." << endl;
+
+} // probarUnir()
+
 // Diseño:
 // --> main() --> Z
 
@@ -194,6 +259,7 @@ int main() {
     probarContiene();
     probarAnyadir();
     probarEliminar();
+    probarUnir();
 
     cout << "Todas las pruebas correctas." << endl;
 

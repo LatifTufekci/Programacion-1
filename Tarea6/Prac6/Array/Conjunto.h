@@ -39,6 +39,8 @@ public:
 
     void eliminar(double valor);
 
+    Conjunto unir(const Conjunto& otro) const;
+
 }; // class
 
 #endif

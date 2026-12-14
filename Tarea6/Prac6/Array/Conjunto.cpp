@@ -122,3 +122,33 @@ void Conjunto::eliminar(double valor) {
     } // if
 
 } // eliminar()
+
+
+// Diseño:
+// Conjunto --> unir() --> Conjunto
+// Precondicion: la union tiene como maximo
+// 100 elementos distintos.
+
+Conjunto Conjunto::unir(const Conjunto& otro) const {
+
+    // Crear un conjunto resultado vacio.
+    Conjunto resultado;
+
+    // Añadir los elementos del conjunto actual.
+    for (unsigned int i = 0; i < cuantos; i++) {
+
+        resultado.anyadir(elementos[i]);
+
+    } // for
+
+    // Añadir los elementos del otro conjunto.
+    for (unsigned int i = 0; i < otro.cuantos; i++) {
+
+        resultado.anyadir(otro.elementos[i]);
+
+    } // for
+
+    // Devolver el nuevo conjunto.
+    return resultado;
+
+} // unir()
