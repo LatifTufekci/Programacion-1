@@ -1,0 +1,25 @@
+/*
+Pregunta 1 — esMultiploEnRango() (2,5 puntos)
+Diseña una función que reciba tres números enteros a, b y n y devuelva verdadero si n está comprendido entre a y b, ambos inclusive, y además es múltiplo de 3.
+Se supone que a ≤ b.
+Implementa la función en C++ y escribe una prueba automática.
+*/
+
+/*
+Pregunta 2 — contarPrimos() (2,5 puntos)
+Diseña una función que reciba un número natural n y devuelva cuántos números primos existen entre 1 y n, ambos inclusive.
+Utiliza obligatoriamente una función auxiliar esPrimo().
+Implementa ambas funciones en C++ y escribe una prueba automática.
+*/
+
+/*
+Pregunta 3 — contarPositivosNegativos() (3 puntos)
+Diseña una función que reciba una lista de números enteros y cuente, por separado, cuántos valores son positivos, cuántos son negativos y cuántos son iguales a cero.
+Implementa la función usando punteros. Para devolver los resultados, utiliza un array de tres casillas.
+Escribe una prueba automática.
+*/
+
+/*
+Pregunta 4 — sumasAcumuladas() (2 puntos)
+Diseña una función que reciba una lista de números enteros y devuelva otra lista donde cada casilla contenga la suma de los elementos de la lista original desde la primera posición hasta esa casilla.
+*/

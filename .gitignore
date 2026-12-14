@@ -1,0 +1,29 @@
+# Archivos compilados
+*.exe
+*.o
+*.out
+*.obj
+*.dll
+a.out
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Datos privados
+.env
+.env.*
+*.pem
+*.key

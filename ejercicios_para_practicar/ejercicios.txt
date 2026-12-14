@@ -1,0 +1,76 @@
+
+Ejercicios de programación:
+
+Para cada uno de ellos hay que:
+
++ diseñar la función
++ implementar la función
++ escribir una prueba automática
+
+Nota: 
+
++ para hacer algunos ejercicios se pueden llamar a funciones ya realizadas en otros.
++ las funciones no pueden comunicarse (leer o escribir) con el usuario, esto es solo posible
+desde main(), pero si hacemos una prueba automática solo podremos escribir para avisar
+que el programa no va bien.
++ hay que recordar que "devolver" no tiene porqué ser return siempre.
+
+Básicos:
+
+-hacer una función que se le pase un número entero y te devuelva el entero siguiente
+
+-calcular el factorial de un número
+
+-recibir un número entero y hacer el sumatorio desde 1 a ese número
+
+-recibir un número entero y hacer el productorio desde 1 a ese número
+
+-hacer una función de entrada que le pida al usuario un número hasta que el usuario introduzca un número positivo
+
+-hacer una función que reciba un año y nos diga si es bisiesto o no.
+
+-hacer una función que reciba un número y nos diga si es primo.
+
+-hacer una función que nos diga si un número es par.
+
+-hacer una función que nos diga si un número es positivo.
+
+-hacer una función que se le pasen 3 valores, 2  sean dos números y el tercero un número del 1 al 4, donde si es un 1 haremos una suma con los números, si es un 2 una resta, si es un 3 una multiplicación y si es un 4 una división
+
+
+
+Sobre listas:
+
+-hacer una función que se le pasen dos números enteros y devolver una lista con todos los números desde el menor hasta el mayor (ambos incluidos).
+
+-hacer una función que se la pase un número entero n y nos devuelva los n primeros números de la serie de Fibonacci en una lista
+
+-hacer una función donde le pasemos analista de números enteros y dos números y nos devuelva otra lista donde se cambien todos las apariciones del primer número por el segundo (manteniendo su posición)
+
+-hacer una función que reciba una lista de números los ordene (de menor a mayor)
+
+-hacer una función que se le pasen dos listas y nos diga si son iguales o no
+
+-hacer una función que se le pasen dos listas y nos diga si la primera está estrictamente incluida en la segunda
+
+-hacer una función que se le pasen dos listas y nos diga si los elementos de la primera están incluidos en la segunda
+
+-hacer una función que se le pase una lista de enteros del 0 al 10 y nos diga qué número aparece más veces
+
+-hacer una función que se le pase una lista de números y nos calcule el máximo, mínimo, la media y la desviación típica.
+
+-hacer una función que se le pase una lista de números y nos calcule la mediana
+
+-hacer una función que se le pase una lista y nos diga si es capicúa
+
+-hacer una función que se le pasen dos listas ordenadas y nos devuelva una tercera lista ordenada con todos los elementos de las dos listas anteriores
+
+- dada una lista de puntos devolver el más lejano al primero
+
+- dada una lista de puntos devolver los que estén en el primer cuadrante
+
+- dados una circunferencia y una lista de puntos devolver los que estén dentro
+
+- dados tres puntos devolver verdadero si están en la misma recta
+
+- dados tres puntos devolver verdadero si forma un triángulo rectángulo ortogonal a los ejes X-Y

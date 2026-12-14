@@ -1,0 +1,25 @@
+/*
+Pregunta 1 — invertirNumero() (2 puntos)
+Diseña una función que reciba un número natural n y devuelva el número formado por sus cifras en orden inverso.
+Implementa la función en C++ utilizando un bucle y escribe una prueba automática.
+No está permitido utilizar cadenas de caracteres (string).
+*/
+
+/*
+Pregunta 2 — buscarMinimo() (2,5 puntos)
+Diseña una función que reciba una lista no vacía de números enteros y devuelva el valor mínimo y la posición de su primera aparición.
+Implementa la función utilizando punteros y escribe una prueba automática.
+*/
+
+/*
+Pregunta 3 — filtrarPares() (2,5 puntos)
+Diseña una función que reciba una lista de números enteros y genere otra lista que contenga únicamente los números pares, manteniendo su orden original.
+La función debe devolver también la cantidad de elementos guardados en la nueva lista.
+Implementa la función utilizando punteros y escribe una prueba automática.
+*/
+
+/*
+Pregunta 4 — contarApariciones() (3 puntos)
+Diseña una función que reciba una lista de números enteros y genere otra lista de la misma longitud, donde cada posición indique cuántas veces aparece el valor correspondiente en la lista original.
+Implementa la función en C++ utilizando bucles anidados y escribe una prueba automática.
+*/

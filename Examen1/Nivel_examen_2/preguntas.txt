@@ -1,0 +1,27 @@
+/*
+Pregunta 1 — esMultiplo() (2 puntos)
+Diseña una función que reciba dos números naturales a y b, siendo b distinto de cero, y devuelva verdadero si a es múltiplo de b, y falso en caso contrario.
+Implementa la función en C++ y escribe una prueba automática
+*/
+
+/*
+Pregunta 2 — contarMultiplos() (2,5 puntos)
+Diseña una función que reciba dos números naturales n y b, siendo b distinto de cero, y devuelva cuántos números comprendidos entre 1 y n, ambos inclusive, son múltiplos de b.
+Para resolver este ejercicio, es obligatorio utilizar la función esMultiplo() del ejercicio anterior.
+Implementa la función en C++ y escribe una prueba automática.
+*/
+
+/*
+Pregunta 3 — sumarMultiplosLista() (2,5 puntos)
+Diseña una función que reciba una lista de números enteros y un número natural b, distinto de cero, y devuelva la suma de todos los elementos de la lista que sean múltiplos de b.
+Es obligatorio utilizar la función esMultiplo() del ejercicio 1.
+Implementa la función en C++ utilizando punteros y escribe una prueba automática.
+*/
+
+/*
+Pregunta 4 — filtrarMultiplos() (3 puntos)
+Diseña una función que reciba una lista de números enteros y un número natural b, distinto de cero, y genere otra lista que contenga únicamente los elementos de la lista original que sean múltiplos de b, manteniendo su orden.
+La función debe devolver la cantidad de elementos almacenados en la nueva lista.
+Es obligatorio utilizar la función auxiliar esMultiplo() del ejercicio 1.
+Implementa la función en C++ utilizando punteros y escribe una prueba automática.
+*/
